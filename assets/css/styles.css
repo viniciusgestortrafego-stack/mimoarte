@@ -502,3 +502,8 @@ p { margin: 0 0 1em; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 .no-js .reveal { opacity: 1; transform: none; }
+
+/* Crédito da agência */
+.rodape__credito { margin-top: 6px !important; font-size: .74rem !important; opacity: .85; }
+.rodape__credito a { color: var(--dourado-claro); text-decoration: none; font-weight: 600; }
+.rodape__credito a:hover { text-decoration: underline; }
